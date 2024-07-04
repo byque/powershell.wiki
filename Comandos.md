@@ -11,6 +11,12 @@ Set-PSReadLineOption
 ```
 [^1]
 
+## Probar conexiones TCP
+
+```powershell
+Test-NetConnection -ComputerName <DNS o IP> -Port <número de puerto>
+```
+
 ## Referencias
 
 * [Sistema de ayuda - Microsoft](https://learn.microsoft.com/es-mx/powershell/scripting/learn/ps101/02-help-system?view=powershell-7.4)
