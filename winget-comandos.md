@@ -18,6 +18,12 @@ Mostrar las versiones de una aplicación
 
 ```winget show <ID aplicación> --versions```
 
+# uninstall (desinstalar)
+
+Desinstalar una versión específica
+
+```winget uninstall --id <ID aplicación> -v <versión>```
+
 # Referencias
 
 [Uso de la herramienta winget para instalar y administrar aplicaciones - Microsoft](https://learn.microsoft.com/es-mx/windows/package-manager/winget/)
