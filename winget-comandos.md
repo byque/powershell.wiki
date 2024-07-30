@@ -45,7 +45,9 @@ Mostrar las versiones de una aplicación
 Desinstalar un programa por nombre
 
 ```winget rm --name <nombre>```
+
 ```winget remove --name <nombre>```
+
 ```winget uninstall --name <nombre>```
 
 Desinstalar una versión específica
