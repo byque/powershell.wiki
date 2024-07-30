@@ -8,6 +8,20 @@ Instalar una versión específica
 
 ```winget install --id <ID aplicación> -v <versión>```
 
+# list (enlistar)
+
+Enlistar los programas instalados
+
+```winget ls```
+
+```winget list```
+
+Enlistar los programas instalados con winget
+
+```winget ls -s winget```
+
+```winget list --source winget```
+
 # search (buscar)
 
 ```winget search <nombre>```
