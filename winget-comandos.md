@@ -22,6 +22,14 @@ Enlistar los programas instalados con winget
 
 ```winget list --source winget```
 
+Enlistar los detalles de un programa especificado por la identificación
+
+```winget ls --id <identificación>```
+
+Enlistar los detalles de un programa especificado por el nombre
+
+```winget ls --name <nombre>```
+
 # search (buscar)
 
 ```winget search <nombre>```
