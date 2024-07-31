@@ -7,7 +7,7 @@ Get-Help
 ## Obtener la ruta a un programa
 
 ```powershell
-Get-Command
+Get-Command <programa>
 ```
 
 ## Terminal
