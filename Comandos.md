@@ -4,6 +4,12 @@
 Get-Help
 ```
 
+## Obtener la ruta a un programa
+
+```powershell
+Get-Command
+```
+
 ## Terminal
 
 ```powershell
