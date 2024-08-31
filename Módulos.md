@@ -4,6 +4,12 @@
 Find-Module -Name <nombre del módulo>
 ```
 
+## import (importar)
+
+```powershell
+Import-Module <ruta\nombre del módulo.psm1>
+```
+
 ## install (instalar)
 
 Instalar una version específica para el usuario actual.
