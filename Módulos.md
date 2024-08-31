@@ -14,3 +14,4 @@ Install-Module -Name <nombre del módulo> -RequiredVersion <versión> -Scope Cur
 
 ## Referencias
 * [Instalación de un módulo PowerShell - Microsoft](https://learn.microsoft.com/es-mx/powershell/scripting/developer/module/installing-a-powershell-module)
+* [Módulos de script - Capítulo 10 - Microsoft Learn](https://learn.microsoft.com/es-mx/powershell/scripting/learn/ps101/10-script-modules)
