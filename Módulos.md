@@ -1,16 +1,16 @@
-## find (encontrar)
+## Find (encontrar)
 
 ```powershell
 Find-Module -Name <nombre del módulo>
 ```
 
-## import (importar)
+## Import (importar)
 
 ```powershell
 Import-Module <ruta\nombre del módulo.psm1>
 ```
 
-## install (instalar)
+## Install (instalar)
 
 Instalar una version específica para el usuario actual.
 
