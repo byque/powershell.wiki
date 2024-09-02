@@ -28,6 +28,8 @@ New-ModuleManifest
 
 ## Remove (remover)
 
+Remover un módulo que ha sido previamente cargado en la memoria.
+
 ```powershell
 Remove-Module -Name <nombre del módulo>
 ```
