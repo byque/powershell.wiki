@@ -10,6 +10,13 @@ Find-Module -Name <nombre del módulo>
 Import-Module <ruta\nombre del módulo.psm1>
 ```
 
+Al desarrollar, para incorporar los cambios realizados se debe forzar la
+importación.
+
+```powershell
+Import-Module -Name YourModuleName -Force
+```
+
 ## Install (instalar)
 
 Instalar una version específica para el usuario actual.
