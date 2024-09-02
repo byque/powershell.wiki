@@ -14,7 +14,7 @@ Al desarrollar, para incorporar los cambios realizados se debe forzar la
 importación.
 
 ```powershell
-Import-Module -Name YourModuleName -Force
+Import-Module -Name <ruta\nombre del módulo.psm1> -Force
 ```
 
 ## Install (instalar)
