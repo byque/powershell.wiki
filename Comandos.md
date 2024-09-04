@@ -12,10 +12,19 @@ Get-Command <programa>
 
 ## Terminal
 
+### Set-PSReadLineOption [^1]
+Personaliza el comportamiento de la edición de línea de comandos en PSReadLine.
+
 ```powershell
 Set-PSReadLineOption
 ```
-[^1]
+
+## Split-Path [^2]
+Devuelve la parte especificada de una ruta de acceso.
+
+```powershell
+Split-Path -Path <ruta>
+```
 
 ## Probar conexiones TCP
 
@@ -25,6 +34,7 @@ Test-NetConnection -ComputerName <DNS o IP> -Port <número de puerto>
 
 ## Referencias
 
-* [Sistema de ayuda - Microsoft](https://learn.microsoft.com/es-mx/powershell/scripting/learn/ps101/02-help-system?view=powershell-7.4)
+- [Sistema de ayuda - Microsoft](https://learn.microsoft.com/es-mx/powershell/scripting/learn/ps101/02-help-system)
 
-[^1]: [Set-PSReadLineOption](https://learn.microsoft.com/es-mx/powershell/module/psreadline/set-psreadlineoption?view=powershell-5.1)
+[^1]: [Set-PSReadLineOption](https://learn.microsoft.com/es-mx/powershell/module/psreadline/set-psreadlineoption)
+[^2]: [Split-Path](https://learn.microsoft.com/es-mx/powershell/module/microsoft.powershell.management/split-path)
