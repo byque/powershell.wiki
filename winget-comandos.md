@@ -54,6 +54,12 @@ Desinstalar una versión específica
 
 ```winget uninstall --id <ID aplicación> -v <versión>```
 
+# upgrade (subir versión)
+
+```powershell
+winget upgrade --id <ID aplicación>
+```
+
 # Referencias
 
 [Uso de la herramienta winget para instalar y administrar aplicaciones - Microsoft](https://learn.microsoft.com/es-mx/windows/package-manager/winget/)
