@@ -5,6 +5,7 @@ Get-Help
 ```
 
 ## Obtener información del anfitrión
+Incluye la versión de PowerShell
 
 ```powershell
 Get-Host
