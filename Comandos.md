@@ -4,13 +4,19 @@
 Get-Help
 ```
 
+## Obtener información del anfitrión
+
+```powershell
+Get-Host
+```
+
 ## Obtener la ruta a un programa
 
 ```powershell
 Get-Command <programa>
 ```
 
-## Terminal
+## Personalización de la Terminal
 
 ### Set-PSReadLineOption [^1]
 Personaliza el comportamiento de la edición de línea de comandos en PSReadLine.
