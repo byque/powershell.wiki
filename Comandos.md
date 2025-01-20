@@ -19,6 +19,14 @@ Get-Host
 Get-ExecutionPolicy
 ```
 
+### Configurar la política de ejecución
+
+Configurar la ejecución de guiones locales sin verificación para la terminal actual.
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+```
+
 ## Obtener la ruta a un programa
 
 ```powershell
