@@ -11,6 +11,14 @@ Incluye la versión de PowerShell
 Get-Host
 ```
 
+## Políticas de Ejecución
+
+### Obtener la política de ejecución actual
+
+```powershell
+Get-ExecutionPolicy
+```
+
 ## Obtener la ruta a un programa
 
 ```powershell
