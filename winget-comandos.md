@@ -62,4 +62,5 @@ winget upgrade --id <ID aplicación>
 
 # Referencias
 
-[Uso de la herramienta winget para instalar y administrar aplicaciones - Microsoft](https://learn.microsoft.com/es-mx/windows/package-manager/winget/)
+- [Uso de la herramienta winget para instalar y administrar aplicaciones - Microsoft](https://learn.microsoft.com/es-mx/windows/package-manager/winget/)
+- [Windows Package Manager Community Repository](https://github.com/microsoft/winget-pkgs)
