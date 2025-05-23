@@ -27,7 +27,14 @@ Get-ExecutionPolicy -Scope Process
 
 ### Configurar la política de ejecución
 
-Configurar la ejecución de guiones locales sin verificación para la terminal actual.
+Omitir la política de ejecución de guiones locales para la terminal actual.
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
+```
+
+
+Ejecución de guiones locales sin verificación para la terminal actual.
 
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
