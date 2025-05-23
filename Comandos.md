@@ -19,6 +19,12 @@ Get-Host
 Get-ExecutionPolicy
 ```
 
+### Obtener la política de ejecución de proceso
+
+```powershell
+Get-ExecutionPolicy -Scope Process
+```
+
 ### Configurar la política de ejecución
 
 Configurar la ejecución de guiones locales sin verificación para la terminal actual.
