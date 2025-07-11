@@ -70,7 +70,8 @@ Test-NetConnection -ComputerName <DNS o IP> -Port <número de puerto>
 
 ## Referencias
 
-- [Sistema de ayuda - Microsoft](https://learn.microsoft.com/es-mx/powershell/scripting/learn/ps101/02-help-system)
+- [Sistema de ayuda - Microsoft Learn](https://learn.microsoft.com/es-mx/powershell/scripting/learn/ps101/02-help-system)
+- [Comandos de Windows - Microsoft Learn](https://learn.microsoft.com/es-mx/windows-server/administration/windows-commands/windows-commands)
 
 [^1]: [Set-PSReadLineOption](https://learn.microsoft.com/es-mx/powershell/module/psreadline/set-psreadlineoption)
 [^2]: [Split-Path](https://learn.microsoft.com/es-mx/powershell/module/microsoft.powershell.management/split-path)
