@@ -68,6 +68,19 @@ Split-Path -Path <ruta>
 Test-NetConnection -ComputerName <DNS o IP> -Port <número de puerto>
 ```
 
+## Usuario
+
+### Obtener el usuario actual
+
+```cmd
+whoami
+```
+
+### Obtener los grupos del usuario actual
+```cmd
+whoami /groups
+```
+
 ## Referencias
 
 - [Sistema de ayuda - Microsoft Learn](https://learn.microsoft.com/es-mx/powershell/scripting/learn/ps101/02-help-system)
